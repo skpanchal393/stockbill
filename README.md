@@ -4,6 +4,7 @@ Inventory and **GST billing** for small Indian shops and distributors, built wit
 It keeps stock in sync with every sale, works out CGST/SGST or IGST from the customer's state, numbers invoices
 by financial year and gives a GST summary for return filing.
 
+[![CI](https://github.com/skpanchal393/stockbill/actions/workflows/ci.yml/badge.svg)](https://github.com/skpanchal393/stockbill/actions/workflows/ci.yml)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
